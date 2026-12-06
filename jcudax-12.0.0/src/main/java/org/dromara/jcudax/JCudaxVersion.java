@@ -24,3 +24,5 @@ public class JCudaxVersion {
 }
 
 // 590b85
+
+// c60f2a

@@ -13,3 +13,5 @@ cd $workDir
 javah -d $headerFileDir org.dromara.jcudax.JCudax
 
 # 898f92
+
+# 6351bf
